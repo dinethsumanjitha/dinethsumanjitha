@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Dineth Weerasinghe! 👋
 
-<!--
-**dinethsumanjitha/dinethsumanjitha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | Computer Science Undergraduate
 
-Here are some ideas to get you started:
+I'm a Computer Science undergraduate at SLIIT City Uni, passionate about software development, problem-solving, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+
+- **Programming Languages:** Java, Python, C++
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Database:** MySQL, SQL
+- **Tools:** GitHub, NetBeans, Cisco Packet Tracer
+
+### 🚀 Academic Projects
+
+- **Anura Stores Management System** – Java Swing, JDBC, MySQL.
+- **MediCare Plus** – Hospital Management System.
+- **Sporteyz** – Sports Equipment E-commerce Website.
+- **Smart City Emergency Services Network** – Cisco Packet Tracer.
+
+### 🌱 Currently Learning
+
+- Advanced Java Development
+- Python Programming
+- Data Structures and Algorithms
+- Software Engineering Concepts
+
+### 🎯 Career Goal
+
+My goal is to become a skilled Software Engineer, gain industry experience, and build meaningful software solutions.
+
+### 🤝 Let's Connect
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/dineth-weerasinghe-8a04283a3)
+- GitHub: [@dinethsumanjitha](https://github.com/dinethsumanjitha)
